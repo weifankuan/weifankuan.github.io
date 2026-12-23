@@ -25,7 +25,7 @@ const records = {
       "topics": [
         "B"
       ],
-      "featured": false
+      "featured": true
     },
     {
       "title": "Fe/Ni substitution at Mn sites in Ca2Mn3O8 enhances interfacial oxygen electrocatalysis for durable zinc-air batteries",
@@ -175,7 +175,7 @@ const records = {
       "topics": [
         "B"
       ],
-      "featured": true
+      "featured": false
     },
     {
       "title": "Solid-State Composite Electrolytes with LATP/TiO2 Ceramic Fillers for Secondary Lithium Batteries",
