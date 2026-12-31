@@ -1,3 +1,11 @@
+(()=>{
+ const join=document.querySelector('.links a[href^="contact.html"]');
+ if(!join||document.querySelector('.links a[href^="conferences.html"]'))return;
+ const link=document.createElement('a');
+ link.href='conferences.html';link.dataset.zh='研討會';link.textContent='Conferences';
+ join.before(link);
+ const nav=join.closest('nav');nav.style.flexWrap='wrap';join.parentElement.style.flexWrap='wrap';
+})();
 const $=id=>document.getElementById(id);
 const items=[...document.querySelectorAll('[data-zh]')];
 items.forEach(e=>e.dataset.en=e.textContent);
